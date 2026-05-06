@@ -19,7 +19,7 @@ export default function Contact() {
         </div>
         <div className="contact-item">
           <div className="label">Locatie</div>
-          <div className="value">Rotterdam, NL</div>
+          <div className="value">Arnhem, NL</div>
         </div>
       </div>
     </div>

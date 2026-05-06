@@ -1,4 +1,4 @@
-const skills = ["React", "JavaScript", "HTML & CSS", "Bootstrap", "React Router", "Git & GitHub", "Vite", "REST APIs"];
+const skills = ["React", "JavaScript", "HTML & CSS", "Bootstrap", "Git & GitHub", "Vite", "REST APIs"];
 
 export default function Skills() {
   return (

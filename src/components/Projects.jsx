@@ -14,7 +14,14 @@ export default function Projects() {
             {project.link
               ? <a href={project.link} target="_blank" rel="noopener noreferrer" className="project-link">Bekijk op GitHub →</a>
               : <span className="project-no-link">Binnenkort online</span>
-            }
+            },
+            <div>
+            {project.host 
+              ? <a href={project.host} target="_blank" rel="noopener noreferrer" className="project-link">Bekijk live →</a>
+              : <span className="project-no-link">Binnenkort online</span>
+            } 
+            </div>
+            
           </div>
         ))}
       </div>
