@@ -12,6 +12,9 @@ const projects = [
     icon: "📋",
     title: "React Admin Dashboard",
     description: "Dashboard met gebruikersbeheer, instellingen en dynamische datakaarten. Gebouwd met React Router en Bootstrap.",
+    link:  "https://github.com/GIT-MK1996/Dashboard",
+    host: "https://genuine-stardust-ba8c19.netlify.app/",
+    
   },
   {
     id: 3,
@@ -23,16 +26,20 @@ const projects = [
   },
   {
     id: 4,
-    icon: "🎨",
+    icon: "📋",
     title: "Portfolio website",
-    description: "Mijn persoonlijke portfolio website gebouwd met React, Vite en moderne CSS technieken.",
+    description: "Mijn persoonlijke portfolio website gebouwd met React, Vite, Javascript.",
+    link: "https://github.com/GIT-MK1996/portfolio2",
+
   },
   {
   id: 5,
   icon: "📱",
-  title: "Html/CSS responsive website",
-  description: "Een eenvoudige responsive website gebouwd met HTML en CSS, gericht op mobiele gebruikers.",
-  },
+  title: "PokeDex HTML/CSS/JavaScript",
+  description: "Een eenvoudige pagina die Pokémon-gegevens ophaalt van de PokeAPI en deze weergeeft in een overzichtelijke interface.",
+  link: "https://github.com/GIT-MK1996/PokeDex",
+  host: "https://git-mk1996.github.io/PokeDex/"
+},
 ];
 
 
